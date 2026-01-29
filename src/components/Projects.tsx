@@ -9,6 +9,14 @@ const Projects = () => {
 
   const projects = [
     {
+      title: 'Site Bruna Design de Sobrancelhas',
+      category: 'Desenvolvimento Web',
+      description: 'Site institucional para profissional de design de sobrancelhas. Layout elegante, informações de serviços, galeria de fotos e formulário de contato.',
+      image: '/images/inicio.png',
+      link: 'https://brunajessen.vercel.app/',
+      type: 'website' as const
+    },
+    {
       title: 'E-commerce Doce Mimo',
       category: 'Desenvolvimento Web',
       description: 'Loja virtual completa para venda de doces artesanais. Sistema de carrinho, checkout e catálogo de produtos.',
