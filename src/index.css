@@ -5,13 +5,13 @@
 }
 
 :root {
-  --primary-color: #6366f1;
-  --secondary-color: #ec4899;
-  --dark-bg: #0f172a;
-  --light-bg: #1e293b;
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --accent: #f59e0b;
+  --primary-color: #d9a441;
+  --secondary-color: #f1d28a;
+  --dark-bg: #090909;
+  --light-bg: #181818;
+  --text-primary: #f5f2eb;
+  --text-secondary: #c7c4bd;
+  --accent: #d9a441;
 }
 
 body {

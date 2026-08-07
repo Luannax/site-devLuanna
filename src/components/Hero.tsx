@@ -6,22 +6,21 @@ const Hero = () => {
       <div className="hero-content">
         <div className="hero-text">
           <div className="hero-badge">
-            <span>✨ Disponível para Freelance</span>
+            <span>● Projetos sob medida para o seu negócio</span>
           </div>
           <h1 className="hero-title">
-            Olá, eu sou <span className="gradient-text">Luanna</span>
+            Soluções digitais que <span className="gradient-text">transformam</span>
           </h1>
           <h2 className="hero-subtitle">
-            Dev de Software & Designer
+            Sistemas sob medida para empresas que querem evoluir
           </h2>
           <p className="hero-description">
-            Procurando alguém que faça mágica com suas redes sociais e desenvolva
-            soluções digitais incríveis? Transformo ideias em realidade com
-            criatividade, código e design!
+            Transformamos processos em sistemas eficientes, seguros e fáceis de usar,
+            desenvolvidos especialmente para a realidade da sua empresa.
           </p>
           <div className="hero-buttons">
             <a href="#contact" className="btn btn-primary">
-              Fale Comigo
+              Solicitar orçamento
             </a>
             <a href="#projects" className="btn btn-secondary">
               Ver Projetos
@@ -30,14 +29,11 @@ const Hero = () => {
         </div>
         <div className="hero-image">
           <div className="image-container">
-            <img 
-              src="/images/profile.jpg" 
-              alt="Luanna Bahia - Dev & Designer" 
-              className="profile-image"
+            <img
+              src="/images/lbs-tech-logo.png"
+              alt="Logo LBS TECH — Soluções que transformam"
+              className="profile-image brand-hero-image"
             />
-            <div className="floating-card card-1">💻</div>
-            <div className="floating-card card-2">🎨</div>
-            <div className="floating-card card-3">✨</div>
           </div>
         </div>
       </div>

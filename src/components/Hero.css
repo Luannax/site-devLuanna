@@ -23,8 +23,8 @@
 .hero-badge {
   display: inline-block;
   padding: 8px 16px;
-  background: rgba(99, 102, 241, 0.1);
-  border: 1px solid rgba(99, 102, 241, 0.3);
+  background: rgba(217, 164, 65, 0.1);
+  border: 1px solid rgba(217, 164, 65, 0.35);
   border-radius: 20px;
   font-size: 0.9rem;
   margin-bottom: 20px;
@@ -39,7 +39,7 @@
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+  background: linear-gradient(135deg, #f1d28a 0%, #b87922 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -75,23 +75,23 @@
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+  background: linear-gradient(135deg, #d9a441 0%, #f1d28a 100%);
   color: white;
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+  box-shadow: 0 10px 30px rgba(217, 164, 65, 0.3);
 }
 
 .btn-secondary {
   background: transparent;
-  border: 2px solid #6366f1;
+  border: 2px solid var(--primary-color);
   color: var(--text-primary);
 }
 
 .btn-secondary:hover {
-  background: rgba(99, 102, 241, 0.1);
+  background: rgba(217, 164, 65, 0.1);
   transform: translateY(-2px);
 }
 
@@ -116,18 +116,22 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 28px;
   border: 5px solid transparent;
   background: linear-gradient(var(--dark-bg), var(--dark-bg)) padding-box,
-              linear-gradient(135deg, #6366f1 0%, #ec4899 100%) border-box;
-  box-shadow: 0 20px 60px rgba(99, 102, 241, 0.3);
+              linear-gradient(135deg, #f1d28a 0%, #a96d1f 100%) border-box;
+  box-shadow: 0 20px 60px rgba(217, 164, 65, 0.22);
   animation: float 6s ease-in-out infinite;
+}
+
+.brand-hero-image {
+  object-fit: cover;
 }
 
 .image-placeholder {
   width: 400px;
   height: 400px;
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(236, 72, 153, 0.2) 100%);
+  background: linear-gradient(135deg, rgba(217, 164, 65, 0.2) 0%, rgba(191, 193, 197, 0.2) 100%);
   border-radius: 50%;
   position: relative;
   display: flex;
