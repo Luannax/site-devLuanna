@@ -172,7 +172,7 @@ const Contact = () => {
               <li><a href="#hero">Início</a></li>
               <li><a href="#about">Sobre</a></li>
               <li><a href="#services">Serviços</a></li>
-              <li><a href="#projects">Projetos</a></li>
+              <li><a href="#projects">Soluções</a></li>
               <li><a href="#pricing">Orçamento</a></li>
             </ul>
           </div>

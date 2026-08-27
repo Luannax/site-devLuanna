@@ -23,7 +23,7 @@ const Hero = () => {
               Solicitar orçamento
             </a>
             <a href="#projects" className="btn btn-secondary">
-              Ver Projetos
+              Ver Soluções
             </a>
           </div>
         </div>
